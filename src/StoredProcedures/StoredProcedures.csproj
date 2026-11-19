@@ -1,8 +1,19 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+    <PackageId>SoftwareMadeSimple.StoredProcedures</PackageId>
+    <Version>1.0.1</Version>
+    <Description>A small .NET library for executing SQL Server stored procedures using Dapper.</Description>
+    <Authors>Rene Wiersma</Authors>
+    <PackageTags>sqlserver;storedprocedures;dapper;database</PackageTags>
+    <RepositoryUrl>https://github.com/ReneWiersma/StoredProcedures</RepositoryUrl>
+    <PackageReadmeFile>README.MD</PackageReadmeFile>
     <RootNamespace>SoftwareMadeSimple.StoredProcedures</RootNamespace>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.MD" Pack="true" PackagePath="\" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Dapper" />

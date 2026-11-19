@@ -28,12 +28,10 @@ Test dependencies:
 
 ## Installation
 
-If this project is not yet published as a NuGet package, reference it directly from another solution/project:
+Install [SoftwareMadeSimple.StoredProcedures](https://www.nuget.org/packages/SoftwareMadeSimple.StoredProcedures) from NuGet:
 
-```xml
-<ItemGroup>
-  <ProjectReference Include="..\path\to\StoredProcedures\src\StoredProcedures\StoredProcedures.csproj" />
-</ItemGroup>
+```shell
+dotnet add package SoftwareMadeSimple.StoredProcedures
 ```
 
 ## Quick Start
